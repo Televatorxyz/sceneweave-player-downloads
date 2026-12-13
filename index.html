@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sceneweave Player für Mac · 0.22.0</title>
+<meta name="description" content="Markiere Anfang und Ende einer Szene. Der Player speichert sie als Loop mit eigenem Tempo, Zoom und Effekten. Deine Videodatei bleibt unverändert."><meta name="theme-color" content="#faf9f5">
+<meta property="og:title" content="Sceneweave Player für Mac"><meta property="og:description" content="Markiere Anfang und Ende einer Szene. Der Player speichert sie als Loop mit eigenem Tempo, Zoom und Effekten. Deine Videodatei bleibt unverändert.">
+<meta property="og:image" content="https://televatorxyz.github.io/sceneweave-player-downloads/assets/player.png">
+<link rel="alternate" hreflang="de" href="./"><link rel="alternate" hreflang="en" href="en.html">
+<link rel="icon" href="assets/icon.png"><link rel="stylesheet" href="style.css"><script defer src="demo.js"></script>
+</head>
+<body>
+<header><a class="brand" href="./"><img src="assets/icon.png" width="48" height="48" alt="">Sceneweave Player</a>
+<nav><a href="#install">Installation</a><a href="en.html" lang="en">English</a></nav></header>
+<main>
+<section class="hero">
+<div class="copy">
+<div class="edition"><span></span> macOS &nbsp; / &nbsp; Testversion 0.22.0</div>
+<h1>Deine Szene.<br><em>In Schleife.</em></h1>
+<p>Markiere Anfang und Ende einer Szene. Der Player speichert sie als Loop mit eigenem Tempo, Zoom und Effekten. Deine Videodatei bleibt unverändert.</p>
+<a class="download" href="https://github.com/Televatorxyz/sceneweave-player-downloads/releases/download/v0.22.0/Sceneweave-Player-0.22.0-macOS-Apple-Silicon.dmg"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Für Mac laden<small>223 MiB</small></a>
+<div class="spec">Apple Silicon · macOS 27+ · App auf Englisch</div>
+</div>
+<figure>
+<div class="player">
+<div class="bar"><i></i><i></i><i></i><span>Loop ausprobieren</span></div>
+<div class="frame"><img src="assets/lake.svg" alt="Illustration eines Bergsees im Abendlicht">
+<svg viewBox="0 0 800 450" aria-hidden="true"><g id="boat" transform="translate(347 343)"><path d="M-25 -5h54l-9 9h-35Z" fill="#192d39"/><path d="M-5 -6v-77l-26 72z" fill="#fff5df"/><path d="M-1 -70v61l32-2Z" fill="#eb7043"/><path d="M-4 -87V0" stroke="#283b42" stroke-width="2"/><path d="M-18 10h38l-12 9h-22zm15 12h17L3 44Z" fill="#243e4d" opacity=".34"/><path d="M-25 5h-55m55 5h-32" stroke="#ffe8b7" opacity=".7" stroke-width="2"/></g></svg></div>
+<div class="controls" hidden><button id="toggle" aria-label="Demo abspielen" data-pause="Demo pausieren"><svg viewBox="0 0 24 24" width="21" height="21" fill="currentColor"><path d="M6 3L21 12L6 21Z"/></svg></button>
+<div class="track"><div class="range"><b>A</b><b>B</b></div><input id="seek" aria-label="Position in der Demo" type="range" min="0" max="12000" value="5400" step="10"></div>
+<output>0:05</output><button id="speed" title="Tempo ändern">1×</button></div>
+</div>
+<figcaption>Demo starten und das Tempo mit 1× wechseln.</figcaption>
+</figure>
+</section>
+<section class="features"><article><img src="assets/loop.png" width="56" height="56" alt=""><h2>Loops speichern</h2><p>Drücke <kbd>I</kbd> für den Anfang und <kbd>O</kbd> für das Ende. Ein Klick auf die Fahne startet die Szene erneut.</p></article><article><img src="assets/play.png" width="56" height="56" alt=""><h2>Bild für Bild</h2><p>Pausiere mit der <kbd>Leertaste</kbd>. Mit den Pfeiltasten gehst du Bild für Bild vor und zurück. Ziehe zwei Finger auf dem Trackpad auseinander, um zu zoomen.</p></article><article><img src="assets/scene-add.png" width="56" height="56" alt=""><h2>Szenen vergleichen</h2><p>Ziehe bis zu vier Videos nebeneinander oder übereinander. Klicke ins Bild, um das jeweilige Video zu steuern.</p></article></section>
+<section id="install"><div><img src="assets/player.png" width="104" height="104" alt=""><h2>Installation</h2><p>Mac mit Apple Chip · ab macOS 27</p></div>
+<div><ol><li>Öffne die DMG-Datei und ziehe Sceneweave Player in den Ordner <b>Programme</b>.</li><li>Wirf das Disk-Image aus und öffne die App aus <b>Programme</b>.</li><li>Die englische Einführung startet beim ersten Öffnen. Über <b>Settings → Show Welcome Tour</b> kannst du sie erneut aufrufen.</li></ol>
+<p>Die App ist lokal signiert und wurde von Apple nicht notarisiert. macOS kann den ersten Start blockieren. Öffne die App nur, wenn du der Quelle vertraust. <a href="https://support.apple.com/de-de/102445">Hinweise von Apple ↗</a></p>
+<details><summary>Tastenkürzel im Player</summary><dl>
+<dt><kbd>Leertaste</kbd></dt><dd>Wiedergabe oder Pause</dd>
+<dt><kbd>I</kbd> / <kbd>O</kbd></dt><dd>Anfang und Ende eines Loops setzen</dd>
+<dt><kbd>L</kbd></dt><dd>Loop ein- oder ausschalten</dd>
+<dt><kbd>←</kbd> / <kbd>→</kbd></dt><dd>Zurück oder vor, in Pause um ein Bild</dd>
+<dt><kbd>↓</kbd> / <kbd>↑</kbd></dt><dd>Langsamer oder schneller</dd>
+<dt><kbd>F</kbd> / <kbd>Esc</kbd></dt><dd>Vollbild öffnen oder verlassen</dd></dl></details>
+<details><summary>Download prüfen · SHA-256</summary>
+<code>1de638b853ddce12f0ae5a45c568a9b98edf67560de91c46cce4ff6c4568f2b0</code><a href="https://github.com/Televatorxyz/sceneweave-player-downloads/releases/download/v0.22.0/Sceneweave-Player-0.22.0-macOS-Apple-Silicon.dmg.sha256">Prüfsumme laden</a></details></div>
+</section></main>
+<footer><span>Sceneweave Player · 0.22.0</span><a href="https://github.com/Televatorxyz/sceneweave-player-downloads/releases/tag/v0.22.0">GitHub Release ↗</a></footer>
+</body></html>
