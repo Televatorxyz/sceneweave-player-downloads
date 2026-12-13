@@ -1,89 +1,127 @@
-*{box-sizing:border-box}
-:root{color-scheme:light;--ink:#172e33;--muted:#506264;--accent:#ad462a;--line:#dcded6}
-body{margin:0 auto;width:min(1140px,89%);background:radial-gradient(ellipse at 82% 19%,#fde7c66e,transparent 36%),#faf9f5;color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-h1,h2,p,figure,ol{margin:0}
-a{color:inherit;text-underline-offset:.2em}
-a:hover{color:var(--accent)}
-a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #478dd7;outline-offset:4px}
-header,footer,.brand,nav,.download,.edition,.bar,.controls{display:flex;align-items:center}
-header,footer{justify-content:space-between;font-size:14px}
-header{height:90px;border-bottom:1px solid var(--line)}
-header a,footer a{text-decoration:none}
-.brand{font-size:19px;font-weight:650;letter-spacing:-.45px;gap:8px}
-nav{gap:34px;font-weight:540}
-.hero{display:grid;grid-template-columns: 41% 53%;justify-content:space-between;align-items:center;padding:clamp(54px,7vw,100px) 0}
-.edition{gap:9px;color:#586965;font-size:12px;letter-spacing:.1em;font-weight:640;text-transform:uppercase}
-.edition span{width:8px;height:8px;background:#57856b;border-radius:100%}
-h1{font:normal clamp(55px,6.45vw,89px)/1.01 Georgia,serif;letter-spacing:-.048em;margin:19px 0 24px}
-em{color:var(--accent);font-weight:400}
-p,.spec,figcaption,footer{color:var(--muted)}
-.copy p{font-size:clamp(16px,1.35vw,19px);letter-spacing:-.01em;line-height:1.55;max-width:415px}
-.download{display:inline-flex;gap:10px;background:var(--ink);border-radius:14px;padding:15px 20px;text-decoration:none;color:white;font-weight:600;margin:28px 0 12px;box-shadow:0 6px 12px #20352f13}
-.download:hover{background:#2b4a4b;color:white}
-.download small{font-weight:400;color:#d4dfdc;border-left:1px solid #ffffff47;padding-left:14px;margin-left:6px}
-.spec,figcaption{font-size:13px}
-.player{border-radius:19px;overflow:hidden;background:#212e35;color:white;border:1px solid #31414a;box-shadow:0 25px 48px -16px #222e3760,0 5px 16px #222e371b}
-.bar{height:36px;gap:7px;position:relative;padding-left:15px}
-.bar span{font-size:12px;color:#e5e9eb;position:absolute;inset:auto 0;text-align:center}
-i{border-radius:100%;width:10px;height:10px;background:#ed886c}
-i+i{background:#ecc276}i+i+i{background:#89ba94}
-.frame{position:relative;aspect-ratio:16/9}
-.frame>*{position:absolute;width:100%;height:100%;inset:0}
-.controls{padding:18px 17px 10px;gap:15px;height:75px}
-[hidden]{display:none}
-button{color:white;background:none;border:0;cursor:pointer;height:36px;min-width:34px;border-radius:8px;padding:0;display:grid;place-items:center}
-button:hover{background:#425159}
-.track{position:relative;flex:1;background:#56636d;height:5px;border-radius:7px}
-.range{position:absolute;left:15%;width:70%;height:100%;background:#ff986c}
-.range b{position:absolute;top:-21px;left:-4px;font:600 11px/1.3 system-ui;color:#ffb18d}
-.range b+b{left:auto;right:-4px}
-.range:before,.range:after{content:"";position:absolute;left:-1px;top:-5px;height:15px;width:2px;background:#ffb18d}
-.range:after{left:auto;right:0}
-#seek{appearance:none;position:absolute;top:-13px;left:-7px;width:calc(100% + 14px);height:31px;background:transparent;cursor:pointer;margin:0}
-#seek::-webkit-slider-thumb{appearance:none;width:14px;height:14px;border-radius:100%;background:white;box-shadow:0 1px 5px #0005}
-#seek::-moz-range-thumb{background:#fff;border:0}
-output{font-variant-numeric:tabular-nums;font-size:12px}
-#speed{background:#ffffff18;font:600 13px system-ui;width:46px}
-figcaption{text-align:center;margin:15px 0 -35px}
-.features,#install{border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(3,1fr);gap:6%;padding:48px 0 60px}
-h2{font-size:21px;letter-spacing:-.035em;margin:6px 0}
-#install{grid-template-columns:35% 1fr;padding-block:70px}
-#install h2{font:40px Georgia,serif;letter-spacing:-.045em}
-#install img{margin-left:-11px}
-ol{padding-left:22px}
-li{padding-left:10px;margin-bottom:12px}
-li::marker{font-weight:650;color:var(--accent)}
-#install div+div p,details{margin-top:22px;font-size:14px}
-summary{cursor:pointer}
-code{display:block;overflow-wrap:anywhere;margin:12px 0}
-footer{padding:24px 0 40px;border-top:1px solid var(--line)}
-@media(max-width:850px){
-body{width:min(90%,620px)}
-header{height:74px}
-nav{gap:16px}
-.hero,.features,#install{grid-template-columns:1fr;gap:34px;padding:42px 0}
-.hero{padding-bottom:72px}
-h1{font-size:clamp(54px,11vw,72px)}
-.copy p{max-width:520px}
-article{display:grid;grid-template-columns:52px 1fr;gap:0 15px}
-article img{grid-row:span 2}
-article h2{margin-top:0}
-#install{gap:20px}
-#install img{display:none}
+:root {
+  color-scheme: dark;
+  --text: #eceef4;
+  --secondary: #b7bdca;
+  --muted: #a4acbd;
+  --border: #ffffff1f;
+  --blue: #79b4ff;
+  font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: var(--text);
+  background: #191a1f;
 }
-@media(max-width:520px){
-header .brand{font-size:16px;gap:5px}
-.brand img{width:37px;height:37px}
-nav{font-size:13px}
-nav a:first-child{display:none}
-.controls{padding-inline:7px;gap:8px;height:66px}
-.bar{height:29px}
-.features{font-size:15px}
-footer{font-size:12px}
+* { box-sizing: border-box }
+body {
+  margin: 0 auto;
+  width: min(91%, 1460px);
+  display: grid;
+  min-height: 100vh;
+  min-height: 100svh;
+  grid-template-rows: auto 1fr auto;
 }
+header,footer,.brand,nav,footer div,.top,.download { display:flex; align-items:center }
+header,footer,.top { justify-content:space-between }
+header { min-height: clamp(66px,10svh,90px); border-bottom:1px solid var(--border) }
+footer { min-height:clamp(54px,8svh,70px); border-top:1px solid var(--border); color:var(--muted); font-size:13px }
+nav,footer div { gap:clamp(18px,2.4vw,36px) }
+nav { font-size:14px; color:var(--secondary) }
+.brand { gap:9px; font-size:20px; letter-spacing:-.65px; font-weight:620 }
+.brand img { margin-left:-5px }
+a { color:inherit; text-decoration:none }
+a:hover { color:white }
+:focus-visible { outline:3px solid var(--blue); outline-offset:5px; border-radius:4px }
+nav a, footer a { padding-block:10px }
+.language { color:var(--blue) }
+.mobile { display:none }
+main {
+  display:grid;
+  grid-template-columns: 31% minmax(0,1fr);
+  column-gap:4.5%;
+  row-gap:clamp(26px,4.4svh,46px);
+  align-content:center;
+  padding:clamp(24px,5svh,70px) 0;
+}
+h1,h2,p { margin:0 }
+h1 {
+  font-size:clamp(34px,min(3.95vw,7.4svh),64px);
+  line-height:1.07;
+  font-weight:650;
+  letter-spacing:-.034em;
+  align-self:end;
+  color:#f6f7fa;
+}
+h1 span { color:var(--blue) }
+.get { align-self:start }
+.download {
+  display:inline-flex; gap:10px; padding:14px 19px;
+  background:#286aea; color:white; border-radius:12px;
+  font-size:16px; font-weight:600; box-shadow:inset 0 1px 0 #ffffff35;
+}
+.download:hover { background:#3278ff }
+.download:active { background:#205cca }
+.download small { border-left:1px solid #ffffff50; padding-left:14px; margin-left:6px; font-size:13px; font-weight:450 }
+.get p { font-size:13px; color:var(--secondary); margin-top:13px }
+svg { width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round }
+.shot {
+  display:block; position:relative; cursor:zoom-in;
+  grid-area:1/2/3/3; align-self:center; justify-self:end;
+  width:min(100%,108svh);
+  border-radius:14px;
+  box-shadow:0 18px 48px -12px #000b, 0 0 0 1px #ffffff32;
+}
+.shot img,#preview img { width:100%; height:auto; display:block; border-radius:inherit }
+.shot span {
+  position:absolute; top:10%; right:2%; padding:8px;
+  display:grid; border-radius:9px; background:#101116c9; color:white; opacity:0;
+}
+.shot:hover span,.shot:focus-visible span { opacity:1 }
+dialog { width:min(92%,490px); padding:24px; background:#262830; color:var(--text); border:1px solid #41434b; border-radius:18px; box-shadow:0 20px 70px #0008; font-size:15px }
+dialog::backdrop { background:#0b0c11db }
+@media (scripting: none) { dialog:target { display:block; position:static; margin:20px auto } .close { display:none } }
+dialog a { color:var(--blue); text-decoration:underline; text-underline-offset:3px }
+dialog p { font-size:14px; color:var(--secondary); margin-top:20px }
+.top { margin-bottom:18px }
+h2 { font-size:19px; font-weight:600; letter-spacing:-.02em }
+.close { display:grid; place-items:center; background:#ffffff0d; color:var(--text); width:34px; height:34px; border:0; border-radius:50%; cursor:pointer }
+.close:hover { background:#ffffff24 }
+ol { padding-left:22px; margin:0 }
+li { padding-left:5px; margin-top:10px }
+li::marker { color:var(--blue) }
+dl { display:grid; grid-template-columns:max-content auto; gap:13px 20px; margin-bottom:0 }
+dd { margin:0 }
+kbd,code { background:#35373e; border:1px solid var(--border); border-radius:5px; padding:2px 6px; font-size:13px }
+code { display:block; overflow-wrap:anywhere; margin:0 0 16px; padding:12px }
+#preview { width:min(97vw,calc((100dvh - 94px)*1.6)); max-width:97vw; max-height:98dvh; padding:0; border-radius:12px; background:#1e1f23 }
+#preview .top { margin:0; padding:7px 12px }
+#preview h2 { font-size:14px }
+#preview img { border-radius:0 }
+@media (max-width:950px) and (min-width:801px) {
+  main { grid-template-columns:34% 1fr; column-gap:3% }
+  .get p { font-size:12px; text-wrap:balance }
+  .download { padding:12px 14px; font-size:15px }
+}
+@media (max-width:800px) {
+  body { width:min(91%,620px) }
+  main { grid-template-columns:100%; justify-items:center; text-align:center; gap:clamp(20px,3.8svh,36px); padding:24px 0 }
+  h1 { font-size:clamp(31px,7vw,42px); max-width:14em; text-wrap:balance }
+  h1 br { display:none }
+  .shot { grid-area:auto; width:min(100%,75svh); justify-self:center; border-radius:10px }
+  .brand { font-size:18px; gap:6px }
+  .brand img { width:40px; height:40px }
+  .get p { margin-top:10px }
+  .mobile { display:inline }
+  nav .help { display:none }
+  footer { flex-direction:column-reverse; gap:0; padding-bottom:12px; font-size:12px }
+  footer div { width:100%; justify-content:space-between; gap:6px; flex-wrap:wrap }
+  #preview { width:97vw }
 
-kbd{font:600 .85em -apple-system,BlinkMacSystemFont,system-ui,sans-serif;background:#f3f1e9;border:1px solid #d5d4cb;border-bottom-width:2px;color:var(--ink);border-radius:5px;padding:1px 5px}
-#install details{border-top:1px solid var(--line);padding-top:14px}
-#install details+details{margin-top:14px}
-#install dl{display:grid;grid-template-columns:max-content auto;gap:8px 20px}
-dd{margin:0}
+
+}
+@media (max-height:680px) and (max-width:800px) {
+  main { gap:14px; padding-block:16px }
+  h1 { font-size:28px }
+  .shot { width:min(100%,56svh) }
+  header { min-height:54px }
+}
+#preview .top { position:sticky; top:0; left:0; background:#1e1f23; z-index:1 }
+#preview .detail { display:block; padding:0; margin:0; width:100%; border:0; cursor:zoom-in }
+#preview .detail[aria-pressed=true] { width:max(155%,1100px); cursor:zoom-out }

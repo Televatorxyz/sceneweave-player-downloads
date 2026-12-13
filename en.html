@@ -1,51 +1,70 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sceneweave Player for Mac · 0.22.0</title>
-<meta name="description" content="Mark the start and end of a scene. The player saves it as a loop with its own speed, zoom and effects. Your original video stays untouched."><meta name="theme-color" content="#faf9f5">
-<meta property="og:title" content="Sceneweave Player for Mac"><meta property="og:description" content="Mark the start and end of a scene. The player saves it as a loop with its own speed, zoom and effects. Your original video stays untouched.">
-<meta property="og:image" content="https://televatorxyz.github.io/sceneweave-player-downloads/assets/player.png">
-<link rel="alternate" hreflang="de" href="./"><link rel="alternate" hreflang="en" href="en.html">
-<link rel="icon" href="assets/icon.png"><link rel="stylesheet" href="style.css"><script defer src="demo.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sceneweave Player for Mac · 0.22.0</title>
+  <meta name="theme-color" content="#191a1f">
+  <meta name="description" content="Clip, loop and remix videos with ease. Apple Silicon · macOS 27+">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sceneweave Player for Mac">
+  <meta property="og:description" content="Clip, loop and remix videos with ease.">
+  <meta property="og:url" content="https://televatorxyz.github.io/sceneweave-player-downloads/en.html">
+  <meta property="og:image" content="https://televatorxyz.github.io/sceneweave-player-downloads/assets/banner-en.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Sceneweave Player · Clip, loop and remix videos with ease.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="alternate" hreflang="de" href="./">
+  <link rel="alternate" hreflang="en" href="en.html">
+  <link rel="icon" href="assets/icon.png">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="page.js"></script>
 </head>
 <body>
-<header><a class="brand" href="en.html"><img src="assets/icon.png" width="48" height="48" alt="">Sceneweave Player</a>
-<nav><a href="#install">Installation</a><a href="./" lang="de">Deutsch</a></nav></header>
+<header>
+  <div class="brand"><img src="assets/icon.png" width="46" height="46" alt="">Sceneweave Player</div>
+  <nav>
+    <a class="help" href="#install">Installation</a>
+    <a class="help" href="#keys">Shortcuts</a>
+    <a class="language" href="index.html" hreflang="de" lang="de">Deutsch</a>
+  </nav>
+</header>
 <main>
-<section class="hero">
-<div class="copy">
-<div class="edition"><span></span> macOS &nbsp; / &nbsp; Preview 0.22.0</div>
-<h1>Your scene.<br><em>On repeat.</em></h1>
-<p>Mark the start and end of a scene. The player saves it as a loop with its own speed, zoom and effects. Your original video stays untouched.</p>
-<a class="download" href="https://github.com/Televatorxyz/sceneweave-player-downloads/releases/download/v0.22.0/Sceneweave-Player-0.22.0-macOS-Apple-Silicon.dmg"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Download for Mac<small>223 MiB</small></a>
-<div class="spec">Apple Silicon · macOS 27+ · English interface</div>
-</div>
-<figure>
-<div class="player">
-<div class="bar"><i></i><i></i><i></i><span>Loop demo</span></div>
-<div class="frame"><img src="assets/lake.svg" alt="Illustration of a mountain lake at sunset">
-<svg viewBox="0 0 800 450" aria-hidden="true"><g id="boat" transform="translate(347 343)"><path d="M-25 -5h54l-9 9h-35Z" fill="#192d39"/><path d="M-5 -6v-77l-26 72z" fill="#fff5df"/><path d="M-1 -70v61l32-2Z" fill="#eb7043"/><path d="M-4 -87V0" stroke="#283b42" stroke-width="2"/><path d="M-18 10h38l-12 9h-22zm15 12h17L3 44Z" fill="#243e4d" opacity=".34"/><path d="M-25 5h-55m55 5h-32" stroke="#ffe8b7" opacity=".7" stroke-width="2"/></g></svg></div>
-<div class="controls" hidden><button id="toggle" aria-label="Play demo" data-pause="Pause demo"><svg viewBox="0 0 24 24" width="21" height="21" fill="currentColor"><path d="M6 3L21 12L6 21Z"/></svg></button>
-<div class="track"><div class="range"><b>A</b><b>B</b></div><input id="seek" aria-label="Demo position" type="range" min="0" max="12000" value="5400" step="10"></div>
-<output>0:05</output><button id="speed" title="Change speed">1×</button></div>
-</div>
-<figcaption>Press play and use 1× to change speed.</figcaption>
-</figure>
-</section>
-<section class="features"><article><img src="assets/loop.png" width="56" height="56" alt=""><h2>Save loops</h2><p>Press <kbd>I</kbd> to mark the start and <kbd>O</kbd> to save the end. Click the flag on the timeline to replay the scene.</p></article><article><img src="assets/play.png" width="56" height="56" alt=""><h2>Frame by frame</h2><p>Pause with <kbd>Space</kbd> and use the left and right arrows to step through frames. Spread two fingers on the trackpad to zoom.</p></article><article><img src="assets/scene-add.png" width="56" height="56" alt=""><h2>Compare scenes</h2><p>Drag up to four videos into a grid. Click a video to control its playback and effects.</p></article></section>
-<section id="install"><div><img src="assets/player.png" width="104" height="104" alt=""><h2>Installation</h2><p>Mac with Apple Silicon · macOS 27 or later</p></div>
-<div><ol><li>Open the DMG and drag Sceneweave Player into <b>Applications</b>.</li><li>Eject the disk image and open the app from <b>Applications</b>.</li><li>The guided tour starts on first launch. Replay it from <b>Settings → Show Welcome Tour</b>.</li></ol>
-<p>This app is locally signed and has not been notarized by Apple. macOS may block the first launch. Only open a copy you trust. <a href="https://support.apple.com/en-us/102445">Apple guidance ↗</a></p>
-<details><summary>Player keyboard shortcuts</summary><dl>
+  <h1>Clip, loop and<br> remix videos<br> <span>with ease.</span></h1>
+  <a class="shot" href="assets/sceneweave-0.22.webp" data-dialog="preview" aria-label="Enlarge preview" title="Enlarge preview"><img width="2560" height="1600" src="assets/sceneweave-0.22.webp" alt="Sceneweave Player showing a mountain scene with the file browser, active loop and effects controls"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6m0-6-7 7M4 14v6h6m-6 0 7-7"/></svg></span></a>
+  <div class="get">
+    <a class="download" href="https://github.com/Televatorxyz/sceneweave-player-downloads/releases/download/v0.22.0/Sceneweave-Player-0.22.0-macOS-Apple-Silicon.dmg"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Download for Mac<small>223 MiB</small></a>
+    <p>Apple Silicon · macOS 27+ · English interface</p>
+  </div>
+</main>
+<footer>
+  <span>Preview 0.22.0</span>
+  <div><a class="help mobile" href="#install">Installation</a><a class="help mobile" href="#keys">Shortcuts</a>
+  <a class="help" href="#checksum">Checksum</a>
+  <a href="https://github.com/Televatorxyz/sceneweave-player-downloads/releases/tag/v0.22.0">GitHub ↗</a></div>
+</footer>
+<dialog id="install" aria-labelledby="install-heading">
+  <div class="top"><h2 id="install-heading">Installation</h2><form method="dialog"><button class="close" aria-label="Close" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></form></div>
+  <ol><li>Open the DMG and drag Sceneweave Player into <b>Applications</b>.</li><li>Eject the disk image and open the app from <b>Applications</b>.</li><li>The guided tour starts on first launch. Replay it from <b>Settings → Show Welcome Tour</b>.</li></ol><p>This app is locally signed and has not been notarized by Apple. macOS may block the first launch. Only open a copy you trust. <a href="https://support.apple.com/en-us/102445">Apple guidance ↗</a></p>
+</dialog>
+<dialog id="keys" aria-labelledby="keys-heading">
+  <div class="top"><h2 id="keys-heading">Shortcuts</h2><form method="dialog"><button class="close" aria-label="Close" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></form></div>
+  <dl>
 <dt><kbd>Space</kbd></dt><dd>Play or pause</dd>
 <dt><kbd>I</kbd> / <kbd>O</kbd></dt><dd>Mark the start and end of a loop</dd>
 <dt><kbd>L</kbd></dt><dd>Toggle loop</dd>
 <dt><kbd>←</kbd> / <kbd>→</kbd></dt><dd>Seek, or step one frame when paused</dd>
 <dt><kbd>↓</kbd> / <kbd>↑</kbd></dt><dd>Slower or faster</dd>
-<dt><kbd>F</kbd> / <kbd>Esc</kbd></dt><dd>Enter or exit full screen</dd></dl></details>
-<details><summary>Verify your download · SHA-256</summary>
-<code>1de638b853ddce12f0ae5a45c568a9b98edf67560de91c46cce4ff6c4568f2b0</code><a href="https://github.com/Televatorxyz/sceneweave-player-downloads/releases/download/v0.22.0/Sceneweave-Player-0.22.0-macOS-Apple-Silicon.dmg.sha256">Download checksum</a></details></div>
-</section></main>
-<footer><span>Sceneweave Player · 0.22.0</span><a href="https://github.com/Televatorxyz/sceneweave-player-downloads/releases/tag/v0.22.0">GitHub Release ↗</a></footer>
-</body></html>
+<dt><kbd>F</kbd> / <kbd>Esc</kbd></dt><dd>Enter or exit full screen</dd></dl>
+</dialog>
+<dialog id="checksum" aria-labelledby="checksum-heading">
+  <div class="top"><h2 id="checksum-heading">Checksum · SHA-256</h2><form method="dialog"><button class="close" aria-label="Close" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></form></div>
+  <code>1de638b853ddce12f0ae5a45c568a9b98edf67560de91c46cce4ff6c4568f2b0</code><a href="https://github.com/Televatorxyz/sceneweave-player-downloads/releases/download/v0.22.0/Sceneweave-Player-0.22.0-macOS-Apple-Silicon.dmg.sha256">Download checksum</a>
+</dialog>
+<dialog id="preview" aria-labelledby="preview-heading">
+  <div class="top"><h2 id="preview-heading">Sceneweave Player 0.22.0</h2><form method="dialog"><button class="close" aria-label="Close" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></form></div>
+  <button type="button" class="detail" aria-label="Detail view" aria-pressed="false"><img width="2560" height="1600" src="assets/sceneweave-0.22.webp" alt="Sceneweave Player showing a mountain scene with the file browser, active loop and effects controls"></button>
+</dialog>
+</body>
+</html>
